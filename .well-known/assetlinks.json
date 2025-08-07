@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.astrocure",
+      "sha256_cert_fingerprints": [
+        "08:7D:E4:4D:FF:4C:80:A5:49:B4:C5:92:DA:D5:4A:D5:A6:1C:3B:00:55:6C:01:16:12:F7:43:DD:23:A9:EA:39",
+        "C9:19:AB:28:BC:00:49:34:72:CD:C5:B6:02:DD:8B:20:DF:BF:E9:56:20:B6:D5:94:F7:9C:60:E9:6D:34:C0:87",
+        "AF:B5:CC:56:9C:CF:01:06:2E:40:BE:95:D8:27:A0:5A:10:32:85:31:E1:93:FD:DB:C3:85:50:9D:25:73:03:B0"
+      ]
+    }
+  }
+]
